@@ -26,7 +26,9 @@ jobs:
         run: flake8 .
 
       - name: Testes com cobertura (mínimo 80%)
-        run: pytest --cov=app --cov-report=term-missing --cov-report=xml --cov-fail-under=80
+        env:
+          PYTHONPATH: .
+        run: python -m pytest --cov=app --cov-report=term-missing --cov-report=xml --cov-fail-under=80
 
       - name: Publicar relatório de cobertura
         uses: actions/upload-artifact@v4
