@@ -9,3 +9,7 @@ htmlcov/
 *.tfstate.*
 *.tfvars
 !terraform.tfvars.example
+.env
+.env.*
+!.env.example
+*.log
