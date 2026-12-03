@@ -48,3 +48,8 @@ Requer credenciais AWS configuradas (`aws configure`). Nunca versione `.tfstate`
 ## CI
 
 A cada push e Pull Request: lint → testes com cobertura ≥ 80% → build Docker → validação do Terraform.
+
+## Teste do fluxo CI/CD
+
+Validação do fluxo de desenvolvimento utilizando GitHub Actions,
+Pull Requests e proteção de branches.
