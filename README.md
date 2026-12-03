@@ -53,3 +53,12 @@ A cada push e Pull Request: lint → testes com cobertura ≥ 80% → build Dock
 
 Validação do fluxo de desenvolvimento utilizando GitHub Actions,
 Pull Requests e proteção de branches.
+
+## Teste do fluxo DevOps
+
+Validação do fluxo de trabalho com GitHub:
+
+- Desenvolvimento em branch feature;
+- Pull Request para develop;
+- Execução automática do GitHub Actions;
+- Pull Request de develop para main.
